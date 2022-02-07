@@ -1,0 +1,1 @@
+MEvert provides a platform where users can discover new activities that best fit their personalities based on the introversion/extroversion personality test.
