@@ -3,8 +3,7 @@ Welcome to the MEvert wiki!
 
 # MEvert Design Documents
 
-  * [MVP List](https://github.com/annkim10/mevert/wiki/MVP-List)
-  * [Database Schema]()
-  * [Sample State]()
-  * [Backend Routes]()
-  * [Frontend Routes and Components]()
+  * [Background and Overview]()
+  * [Functionality and MVP](https://github.com/annkim10/mevert/wiki/MVP-List)
+  * [Technologies and Technical Challenges]()
+  * [Group Members and Work Breakdown]()
