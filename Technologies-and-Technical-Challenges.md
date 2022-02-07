@@ -1,3 +1,4 @@
-### Architecture
+
+#### Frontend: React-Redux
 #### Backend: Node, Express, MongoDB
-#### Frontend: React and React Native with Redux
+#### API: Google Calender API, Google Map API, Board API
