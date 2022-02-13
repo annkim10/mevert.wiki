@@ -2,6 +2,6 @@
 #### Frontend: 
      React-Redux
 #### Backend:  
-     Node, Express, MongoDB
+     Moongose, Express, MongoDB
 #### APIs: 
      Calender API, Map API
